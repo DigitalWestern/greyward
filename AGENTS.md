@@ -40,7 +40,7 @@
     `{"providerInstanceId": "muse", "model": "muse-wonder-full-1.0",
     "options": {"reasoningEffort": "xhigh"}}`.
   - If you are Muse, the reviewer is Claude: target
-    `{"providerInstanceId": "claudeAgent", "model": "claude-opus-5-5",
+    `{"providerInstanceId": "claudeAgent", "model": "claude-opus-5-6",
     "options": {"effort": "high"}}`.
   - The reviewer has no memory of your session. Put the diff, the file
     paths, and what to check in `task`.
